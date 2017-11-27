@@ -6,3 +6,5 @@ Rochester100/
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
 _/NickysFolders/data.txt
+config.bat
+node_modules
